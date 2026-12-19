@@ -7,23 +7,23 @@ class Kx < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/jzills/kx/releases/download/v0.15.1/kx_v0.15.1_darwin_amd64.tar.gz"
-      sha256 "5bc8ab6455a2a5105ddacb11ab6523334a76ef899ab011b2d3d94a556a098916"
+      url "https://github.com/jzills/kx/releases/download/v0.15.2/kx_v0.15.2_darwin_amd64.tar.gz"
+      sha256 "132bb83ae4fc7a34cd31625630c111573956fac2471a9be465d8bbf927fb0ae3"
     end
     on_arm do
-      url "https://github.com/jzills/kx/releases/download/v0.15.1/kx_v0.15.1_darwin_arm64.tar.gz"
-      sha256 "0abc4c506e2e356a2bcc1a06b3e67c91e4b3706a3faf59e57302881c3727e45f"
+      url "https://github.com/jzills/kx/releases/download/v0.15.2/kx_v0.15.2_darwin_arm64.tar.gz"
+      sha256 "227df9b16227c81eb7b1b58b141dc86f2f61c72b206c6872aedaa7b66074eb6a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/jzills/kx/releases/download/v0.15.1/kx_v0.15.1_linux_amd64.tar.gz"
-      sha256 "19cc975ee9aeed099cf905eb37bea8a19c3f4c449454fcfba20d8edcae228bd9"
+      url "https://github.com/jzills/kx/releases/download/v0.15.2/kx_v0.15.2_linux_amd64.tar.gz"
+      sha256 "442273bf1eeda23e729045a3f77d0d5434b7a645092628d0a2b1c510677636d1"
     end
     on_arm do
-      url "https://github.com/jzills/kx/releases/download/v0.15.1/kx_v0.15.1_linux_arm64.tar.gz"
-      sha256 "9f7c9fd5fdb05f810ca1082b26792188dd3e2bc4aa36b2e86904c236764b5185"
+      url "https://github.com/jzills/kx/releases/download/v0.15.2/kx_v0.15.2_linux_arm64.tar.gz"
+      sha256 "ef1478bbc4c57d450cc2ec8364c8dabbefcaeadacec01af693ccf0263fb368f1"
     end
   end
 
